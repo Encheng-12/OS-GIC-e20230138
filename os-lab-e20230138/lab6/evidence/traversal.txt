@@ -1,0 +1,3 @@
+item.txt
+cat: demo/sealed-silver/item.txt: Permission denied
+inside

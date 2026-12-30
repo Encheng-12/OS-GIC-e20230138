@@ -1,0 +1,4 @@
+drwx------ 700 gic-teav-encheng:gic-teav-encheng private
+-rw------- 600 gic-teav-encheng:gic-teav-encheng private/record.txt
+drwxr-x--- 750 gic-teav-encheng:gic-teav-encheng shared
+-rw-r----- 640 gic-teav-encheng:gic-teav-encheng shared/notice.txt
